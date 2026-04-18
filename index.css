@@ -1,0 +1,99 @@
+.bg-container{
+    background-image: url('https://images.unsplash.com/photo-1544006659-f0b21884ce1d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFuJTIwbGFwdG9wfGVufDB8fDB8fHww');
+    height: 100vh;
+    background-size: cover;
+    padding: 30px;
+}
+.heading{
+    color: white;
+    font-family: 'times new roman';
+    font-size: 30px;
+    font-weight: 700;
+}
+.list{
+    color: white;
+    list-style-type: none;
+    font-family: 'times new roman';
+    font-weight: 700;
+    padding-left: 30px;
+    font-size: medium;
+}
+.second-container{
+    margin-top: 160px;
+}
+.lorom-heading{
+    color: white;
+    text-align: center;
+    font-family: 'times new roman';
+    font-weight: bold;
+}
+.lorom-paragraph{
+    color: white;
+    text-align: center;
+    font-family: 'timesnew roman';
+    font-size: 25px;
+}
+.but-tag{
+    color: white;
+    background-color:#f95b5c;
+    padding-top:15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+    font-family: 'gill sans';
+    border-style: none;
+}
+.company-div{
+    max-width:1255px;
+    margin:auto;
+}
+.Company-title{
+    text-align: center;
+    font-size:33px;
+    margin:45px 0px;
+    font-family: 'gill sans';
+}
+.Company-content{
+    display: flex;
+}
+.left-content{
+    flex: 50%;
+}
+.Right-content{
+     flex:50%;
+    height:290px;
+    text-align:justify;
+    background-color: rgb(228, 228, 228);
+    padding:20px 40px;
+    box-sizing: border-box;
+}
+.paragraph-content{
+    font-family: 'lucida sans';
+    font-style: italic;
+    font-weight: 500;
+}
+.Company-Btn-Div{
+    text-align: center;
+}
+.Company-Btn{
+      color: white;
+    background-color:#f95b5c;
+    padding-top:15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+    font-family: 'gill sans';
+    border-style: none;
+}
+.last-content{
+   background-color: black;
+   color: white;
+   font-family: 'times new roman';
+   font-size: 20px;
+   font-weight: 800;
+   padding:20px 0px;
+   text-align: center;
+   margin-top:40px;
+}
